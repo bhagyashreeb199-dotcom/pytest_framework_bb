@@ -1,3 +1,0 @@
-
-class DemoTest():
-    pass
