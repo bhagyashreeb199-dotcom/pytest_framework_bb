@@ -1,5 +1,5 @@
 {
-    "username": "testuser",
-    "password": "test123",
-    "expected_result": "Login successful"
+    "username": "tomsmith",
+    "password": "SuperSecretPassword!",
+    "expected_result": "You logged into a secure area!"
 }
