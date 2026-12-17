@@ -14,4 +14,3 @@ def test_profile():
 def test_logout():
     print("Executing logout test")
     assert True
-
